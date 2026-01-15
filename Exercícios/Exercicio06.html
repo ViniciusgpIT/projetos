@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration Form</title>
+    <link rel="stylesheet" href="Exercicio06.css">
+</head>
+
+<body>
+    <header>
+        <h4>EVENT REGISTRATION FORM</h4>
+    </header>
+    <section>
+        <form action="/">
+            <div style="display: flex;" class="Nome">
+                <div><label for="campoNome"> Nome</label>
+                    <input type="text" id="campoNome">
+                    <p class="Legenda">Nome</p>
+                </div>
+                <div>
+                    <label for="campoSobreNome" style="margin-left: 10px;"></label>
+                    <input type="text" id="campoSobreNome">
+                    <p class="Legenda">Sobrenome</p>
+                </div>
+            </div>
+            <div class="Companhia">
+                <label for="campoCompanhia"> Companhia</label>
+                <input type="text" id="campoCompanhia">
+            </div>
+            <div>
+                <label for="campoEmail"> E-mail</label>
+                <input type="email" id="campoEmail">
+            </div>
+            <div style="display: flex;" class="Fone">
+                <div><label for="campoDDD"> Telefone</label>
+                    <input type="number" id="campoDDD">
+                    <p class="Legenda">DDD</p>
+                </div>
+                <div>
+                    <label for="campoFone" style="margin-left: 10px;"></label>
+                    <input type="number" id="campoFone" maxlength="9">
+                    <p class="Legenda">Telefone</p>
+                </div>
+            </div>
+            <div class="Opcoes">
+                <label for="ListaOpcoes">Assunto</label>
+                <select name="ListaOpcoes" id="ListaOpcoes">
+                    <option value="Opcao1">Opção 1</option>
+                    <option value="Opcao2">Opção 2</option>
+                    <option value="Opcao3">Opção 3</option>
+                </select>
+            </div>
+            <div>
+                <p>Já é nosso consumidor?</p>
+                <div>
+                    <label for="jaConsumidor">Sim</label>
+                    <input type="radio" id="jaConsumidor">
+                </div>
+                <div>
+                    <label for="naoConsumidor">Não</label>
+                    <input type="radio" id="naoConsumidor">
+                </div>
+            </div>
+            <div>
+                <button type="button">Enviar</button>
+            </div>
+        </form>
+
+    </section>
+</body>
+
+</html>

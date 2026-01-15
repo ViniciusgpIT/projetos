@@ -1,0 +1,15 @@
+Códigos front:
+
+npm i -g @nestjs/cli
+
+nest new api-nest
+
+npx prisma migrate dev --name init
+
+npx prisma generate
+
+npm install @nestjs/passport passport passport-local
+npm install @nestjs/jwt passport-jwt
+npm install bcrypt
+npm i --save-dev @types/bcrypt
+npm i --save-dev @types/passport-jwt

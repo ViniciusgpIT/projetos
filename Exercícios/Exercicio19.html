@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Lista de Funcionários</h1>
+    <section>
+        <div>
+            <label for="cargo">Informe o cargo desejado:</label>
+            <input type="text" id="cargo" />
+        </div>
+    </section>
+    <button type="button" onclick="mostrarFuncionarios2()">Filtrar Cargos</button>
+    <section>
+        <ul id="listaFiltro"></ul>
+    </section>
+    <hr />
+    <section>
+        <div>
+            <label for="salMax">Informe o salário máximo:</label>
+            <input type="number" id="salMax" />
+        </div>
+        <div>
+            <label for="salMin">Informe o salário mínimo:</label>
+            <input type="number" id="salMin" />
+        </div>
+        <button type="button" onclick="puxarSalarios()">Salários Enquadrados</button>
+        <ul id="salarios"></ul>
+    </section>
+
+
+
+    <script src="./Exercicio19.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>HTML Dinâmico</h1>
+    <section>
+        <style>
+            ul li.verde {
+                color: rgb(50, 197, 50);
+            }
+
+            ul li.amarelo {
+                color: yellow;
+            }
+
+            ul li.vermelho {
+                color: rgb(202, 8, 8);
+            }
+        </style>
+        <div>
+            <label for="CampoNome">Nome do Item</label>
+            <input type="text" id="CampoNome" />
+        </div>
+        <div>
+            <label for="CampoQuantidade">Quantidade do Item</label>
+            <input type="text" id="CampoQuantidade" />
+        </div>
+        <button type="button" onclick="adicionaItem()">Adicionar Item</button>
+
+        <ul id="listaEstoque"></ul>
+
+    </section>
+    <hr />
+    <section>
+        <button type="button" onclick="mostrarListinha()">Mostrar Listinha</button>
+        <ul id="listinha"></ul>
+    </section>
+    <script src="./aula10.js"></script>
+</body>
+
+</html>

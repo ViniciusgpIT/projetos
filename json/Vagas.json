@@ -1,0 +1,106 @@
+{
+  "vagas": [
+    {
+      "id": "yhu8",
+      "titulo": "Desenvolvedor Front-end Angular - Pleno",
+      "motivo": "Aumento de demanda por conta de novos projetos fechados",
+      "requisitos": [
+        "3 anos de experiência com Angular CLI",
+        "Conhecimento de Observables e Rxjs",
+        "Conhecimento em requisições de API Rest",
+        "Experiência em criação de documentações"
+      ],
+      "quantidade": 2,
+      "aprovacao": "Pendente",
+      "gestorId": "u651",
+      "dataSolicitacao": "2025-10-28T15:30:00.000Z"
+    },
+    {
+      "id": "63b1",
+      "titulo": "Titulo",
+      "motivo": "Funcionando",
+      "requisitos": [
+        "Seila",
+        "Não Sei",
+        "TantoFaz",
+        "Novo Requisito"
+      ],
+      "quantidade": "3",
+      "aprovacao": "Pendente",
+      "gestorId": "966c",
+      "dataSolicitacao": "2025-11-14"
+    }
+  ],
+  "gestor": [
+    {
+      "id": "u651",
+      "nome": "Anderson Dias",
+      "email": "anderson.dias@itlean.com.br",
+      "cargo": "Gerente de delivery",
+      "departamentoId": "k76i"
+    },
+    {
+      "id": "j81b",
+      "nome": "Samanta Padilha",
+      "email": "samanta.padilha@itlean.com.br",
+      "cargo": "Gerente de gente e gestão",
+      "departamentoId": "i90v"
+    },
+    {
+      "id": "4278",
+      "nome": "Matheus Pinheiro",
+      "email": " matheus.pinheiro@itlean.com.br",
+      "cargo": "Professor de Artes das Trevas",
+      "departamentoId": "i90v"
+    },
+    {
+      "id": "966c",
+      "nome": "Marco Fain",
+      "email": "marco.fain@itlean.com.br",
+      "cargo": "Diretor Delivery Senior",
+      "departamentoId": "k76i"
+    },
+    {
+      "id": "9cfe",
+      "nome": " Higor Alves",
+      "email": "higor.alves@itlean.com.br",
+      "cargo": "Arquiteto Solucoes Full Stack Senior",
+      "departamentoId": "k76i"
+    },
+    {
+      "id": "8a33",
+      "nome": "Aline Cruz",
+      "email": "aline.cruz@grupobgb.com.br",
+      "cargo": "Coordenadora Gente e Gestao Pleno",
+      "departamentoId": "i90v"
+    },
+    {
+      "id": "29c3",
+      "nome": "Karla Lemes",
+      "email": "karla.lemes@itlean.com.br",
+      "cargo": "Gerente Parcerias, alianças e eventos Senior",
+      "departamentoId": "8050"
+    },
+    {
+      "id": "bc12",
+      "nome": "Leonardo",
+      "email": "leonardo@email.com",
+      "cargo": "Gestor Comercial",
+      "departamentoId": "8050"
+    }
+  ],
+  "departamento": [
+    {
+      "id": "i90v",
+      "departamento": "Gente"
+    },
+    {
+      "id": "k76i",
+      "departamento": "Operação"
+    },
+    {
+      "id": "8050",
+      "departamento": "Eventos"
+    }
+  ]
+}

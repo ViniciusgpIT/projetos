@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+</head>
+
+<body>
+    <section>
+        <div id="formularioCriacao" class="container center">
+            <h2 id="titulo">Criar Produtos</h2>
+            <div>
+                <label for="campoNome">Nome</label>
+                <input class="form-control" type="text" id="campoNome">
+            </div>
+            <div>
+                <label for="campoEmail">E-mail</label>
+                <input class="form-control" type="email" id="campoEmail">
+            </div>
+            <div>
+                <label for="campoTelefone">Telefone</label>
+                <input class="form-control" type="text" id="campoTelefone">
+            </div>
+            <div>
+                <label for="campoIdade">Idade</label>
+                <input class="form-control" type="number" id="campoIdade">
+            </div>
+            <div>
+                <label for="campoCidade">Cidade</label>
+                <input class="form-control" type="text" id="campoCidade">
+            </div>
+            <div>
+                <label for="campoEstado">Estado</label>
+                <input class="form-control" type="text" id="campoEstado">
+            </div>
+            <button type="button" onclick="criaEeditaPessoas(`${idEditPessoa}`)">Criar Pessoa</button>
+        </div>
+        <div class="container text-center">
+            <table class="table table-bordered table-dark">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nome</th>
+                        <th>E-mail</th>
+                        <th>Telefone</th>
+                        <th>Idade</th>
+                        <th>Cidade</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tbody id="corpoTabela">
+                </tbody>
+            </table>
+        </div>
+        <hr />
+        <!-- <div id="formularioEdicao" style="display: none;" class="container center">
+            <h2>Editar Produtos</h2>
+            <div>
+                <label for="campoEditNome">Nome</label>
+                <input class="form-control" type="text" id="campoEditNome">
+            </div>
+            <div>
+                <label for="campoEditEmail">E-mail</label>
+                <input class="form-control" type="email" id="campoEditEmail">
+            </div>
+            <div>
+                <label for="campoEditTelefone">Telefone</label>
+                <input class="form-control" type="text" id="campoEditTelefone">
+            </div>
+            <div>
+                <label for="campoEditIdade">Idade</label>
+                <input class="form-control" type="number" id="campoEditIdade">
+            </div>
+            <div>
+                <label for="campoEditCidade">Cidade</label>
+                <input class="form-control" type="text" id="campoEditCidade">
+            </div>
+            <div>
+                <label for="campoEditEstado">Estado</label>
+                <input class="form-control" type="text" id="campoEditEstado">
+            </div>
+            <button type="button" onclick="editaPessoa()">Editar Pessoa</button>
+        </div> -->
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./Exercicio31+.js"></script>
+</body>
+
+</html>

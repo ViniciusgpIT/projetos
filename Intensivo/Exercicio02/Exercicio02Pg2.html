@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+</head>
+
+<body style="background-color: aqua;">
+    <div id="formCriaOuEdita" style="visibility: hidden;" class="container">
+        <header>
+            <h1 id="tituloForm" style="text-align: justify;"></h1>
+            <button type="button" class="btn btn-primary"
+                onclick=" localStorage.clear() ;window.location = './Exercicio02Pg1.html'">Voltar</button>
+        </header>
+        <div>
+            <label for="campoTituloCurso">Titulo do Curso</label>
+            <input type="text" id="campoTituloCurso">
+        </div>
+        <div>
+            <label for="">Categoria</label>
+            <select id="campoCategoriaCurso">
+            </select>
+        </div>
+        <div>
+            <label for="">Mentor do Curso</label>
+            <select id="campoMentorCurso">
+            </select>
+        </div>
+        <div>
+            <label for="campoPrecoCurso">Preço do Curso</label>
+            <input type="number" id="campoPrecoCurso">
+        </div>
+        <div>
+            <label for="campoCHCurso">Carga Horária do Curso</label>
+            <input type="number" id="campoCHCurso">
+        </div>
+        <div>
+            <label for="">Nivel do Curso</label>
+            <select id="campoNivelCurso">
+                <option value='Iniciante'>Iniciante</option>
+                <option value='Intermediário'>Intermediário</option>
+                <option value='Avançado'>Avançado</option>
+            </select>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./Exercicio02Pg2.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+</head>
+
+<body>
+    <header>
+        <div>
+            <h1>Funcionários</h1>
+            <button type="button" class="btn btn-primary btn-sm"><a href="./Exercicio32Pg1.html"
+                    style="color: black;">Departamentos</a></button>
+        </div>
+    </header>
+    <section>
+        <div>
+            <h4>Filtro por Departamento</h4>
+            <div>
+                <label for="campoFiltDepart">Nome da Departamento</label>
+                <select id="campoFiltDepart">
+                    <option value="0">Não informar</option>
+                </select>
+                <button type="button" onclick="getFuncionarios()">Filtrar</button>
+            </div>
+        </div>
+        <hr />
+        <div>
+            <table id="tabelaFuncionarios">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nome</th>
+                        <th>Cargo</th>
+                        <th>Salário</th>
+                        <th>Departamento</th>
+                        <th colspan="2"><button type="button" onclick="mostrarFormularioDeEdicao(`${idEditFuncionario}`);
+                                document.getElementById('butaoEditCreat').innerText = 'Criar Funcionário';
+                                document.getElementById('tituloForm').innerText = 'Criar Funcionário'
+                                ">Criar
+                                Funcionário</button></th>
+                    </tr>
+                </thead>
+                <tbody id="corpoTabelaDeparts">
+                </tbody>
+            </table>
+        </div>
+        <div id="formEditOrCreat" style="visibility: hidden;">
+            <h4 id="tituloForm"></h4>
+            <div>
+                <label for="campoNomeFuncionario">Nome do Funcionário</label>
+                <input type="text" id="campoNomeFuncionario">
+            </div>
+            <div>
+                <label for="campoCargoFuncionario">Cargo do Funcionário</label>
+                <input type="text" id="campoCargoFuncionario">
+            </div>
+            <div>
+                <label for="campoSalarioFuncionario">Salário do Funcionário</label>
+                <input type="text" id="campoSalarioFuncionario">
+            </div>
+            <div>
+                <label for="campoDepartamentoFuncionario">Departamento do Funcionário</label>
+                <input type="text" id="campoDepartamentoFuncionario">
+            </div>
+
+            <button id="butaoEditCreat" type="button"
+                onclick="criarEeditarFuncionario(`${idEditFuncionario}`)"></button>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+        <script src="./Exercicio32Pg2.js"></script>
+</body>
+
+</html>

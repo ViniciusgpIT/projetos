@@ -1,0 +1,61 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "nomeCompleto": "Alice Gestora",
+      "cpf": "111.111.111-11",
+      "email": "alice@email.com",
+      "cargo": "Gerente de Projetos",
+      "salario": 10000,
+      "username": "gestor",
+      "password": "password",
+      "perfil": "Gestor"
+    },
+    {
+      "id": "2",
+      "nomeCompleto": "Beto RH",
+      "cpf": "222.222.222-22",
+      "email": "beto@email.com",
+      "cargo": "Analista de RH",
+      "salario": 6000,
+      "username": "rh",
+      "password": "password",
+      "perfil": "RH"
+    },
+    {
+      "id": "8d7e",
+      "nomeCompleto": "Matheus Pinheiro",
+      "cpf": "12312312321",
+      "email": "matheus.pinheiro@itlean.com.br",
+      "cargo": "Front/Professor",
+      "salario": 50000,
+      "username": "Pinheiro",
+      "password": "123abc",
+      "perfil": "Gestor"
+    },
+    {
+      "id": "4de8",
+      "nomeCompleto": "Vinicius Gomes",
+      "cpf": "47901380896",
+      "email": "viniciusgomespadilha@gmail.com",
+      "cargo": "IT Lindo",
+      "salario": 2500,
+      "username": "ViniVini",
+      "password": "123abc",
+      "perfil": "Colaborador",
+      "gestorId": "8d7e"
+    }
+  ],
+  "solicitacaoFerias": [
+    {
+      "id": "014e",
+      "colaboradorId": "4de8",
+      "gestorId": "8d7e",
+      "dataInicio": "2025-11-17",
+      "dataFim": "2025-11-28",
+      "motivoSolicitacao": "Não aguento mais.",
+      "status": "Aprovada",
+      "dataSolicitacao": "2025-10-30"
+    }
+  ]
+}

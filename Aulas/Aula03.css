@@ -1,0 +1,5 @@
+table.tabelaNotas thead tr th,
+table.tabelaNotas tbody tr td{
+    border: 1px solid black;
+    text-align: center;
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador de Tarefas</title>
+</head>
+
+<body>
+    <h1>Gerenciador de Tarefas</h1>
+    <section>
+        <div>
+            <label for="tarefaTitulo">Título da tarefa:</label>
+            <input type="text" id="tarefaTitulo"/>
+        </div>
+        <div>
+            <label for="tarefaDescricao">Descrição da tarefa:</label>
+            <textarea id="tarefaDescricao"></textarea>
+        </div>
+        <div>
+            <label for="tarefaStatus">Status da tarefa:</label>
+            <select name="status" id="tarefaStatus">
+                <option value="1">Pendente</option>
+                <option value="2">Concluída</option>
+            </select>
+            <button type="button" onclick="adicionarTarefa()">Adicionar Tarefa</button>
+        </div>
+    </section>
+    <hr />
+    <section>
+        <table style="text-align: center; border: 2px solid black;">
+            <thead>
+                <th style="border: 1px solid gray;">
+                    Título
+                </th>
+                <th style="border: 1px solid gray;">
+                    Descrição
+                </th>
+                <th style="border: 1px solid gray;">
+                    Status
+                </th>
+                <th colspan="3" style="border: 1px solid gray;">
+                    Alterações
+                </th>
+            </thead>
+            <tbody id="corpoDaTabela">
+            </tbody>
+        </table>
+    </section>
+    <section>
+        <p id="infoTabela"></p>
+    </section>
+
+    <script src="./Exercicio25.js"></script>
+</body>
+
+</html>

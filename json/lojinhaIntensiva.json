@@ -1,0 +1,82 @@
+{
+  "categorias": [
+    {
+      "nome": "Camisetas",
+      "id": "abc1"
+    },
+    {
+      "id": "abc2",
+      "nome": "Calças"
+    },
+    {
+      "id": "abc3",
+      "nome": "Vestidos"
+    },
+    {
+      "id": "abc4",
+      "nome": "Jaquetas"
+    },
+    {
+      "nome": "Acessórios",
+      "id": "abc5"
+    }
+  ],
+  "produtos": [
+    {
+      "id": "xyz1",
+      "nome": "Camiseta Azul",
+      "categoriaId": "abc1",
+      "preco": 59.9,
+      "tamanho": "M",
+      "estoque": 10
+    },
+    {
+      "id": "xyz2",
+      "nome": "Calça Jeans",
+      "categoriaId": "abc2",
+      "preco": 129.9,
+      "tamanho": "G",
+      "estoque": 5
+    },
+    {
+      "id": "xyz3",
+      "nome": "Vestido Floral",
+      "categoriaId": "abc3",
+      "preco": 199.9,
+      "tamanho": "M",
+      "estoque": 4
+    },
+    {
+      "id": "xyz4",
+      "nome": "Jaqueta de Couro",
+      "categoriaId": "abc4",
+      "preco": 299.9,
+      "tamanho": "G",
+      "estoque": 2
+    },
+    {
+      "id": "xyz5",
+      "nome": "Boné Preto",
+      "categoriaId": "abc5",
+      "preco": 39.9,
+      "tamanho": "Único",
+      "estoque": 15
+    },
+    {
+      "nome": "Seila",
+      "categoriaId": "abc1",
+      "preco": "124.0",
+      "tamanho": "G",
+      "estoque": 214,
+      "id": "7b61"
+    },
+    {
+      "nome": "Boné",
+      "categoriaId": "abc5",
+      "preco": "200.0",
+      "tamanho": "UN",
+      "estoque": 25,
+      "id": "8ea8"
+    }
+  ]
+}

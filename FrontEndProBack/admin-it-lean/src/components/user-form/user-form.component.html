@@ -1,0 +1,72 @@
+
+<div class="bg-white p-6 rounded-lg shadow-md max-w-2xl mx-auto">
+  @if (isLoading()) {
+    <div class="flex justify-center items-center h-64">
+      <app-spinner [size]="'lg'"></app-spinner>
+    </div>
+  } @else {
+    <h2 class="text-2xl font-semibold text-gray-800 mb-6">
+      {{ isEditMode() ? 'Editar Usuário' : 'Criar novo Usuário' }}
+    </h2>
+    <form [formGroup]="userForm" (ngSubmit)="onSubmit()" class="space-y-6">
+      <!-- Campo Nome -->
+      <div>
+        <label for="name" class="block text-sm font-medium text-gray-700">Nome</label>
+        <input 
+          id="name" 
+          formControlName="name" 
+          type="text" 
+          class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-red-500 focus:border-red-500 sm:text-sm"
+        >
+      </div>
+      
+      <!-- Campo Email -->
+      <div>
+        <label for="email" class="block text-sm font-medium text-gray-700">E-mail</label>
+        <input 
+          id="email" 
+          formControlName="email" 
+          type="email" 
+          class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-red-500 focus:border-red-500 sm:text-sm"
+        >
+      </div>
+
+      <!-- Campo Senha -->
+      <div>
+        <label for="password" class="block text-sm font-medium text-gray-700">Senha</label>
+        <input 
+          id="password" 
+          formControlName="password" 
+          type="password" 
+          class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-red-500 focus:border-red-500 sm:text-sm"
+        >
+        @if (isEditMode()) {
+          <p class="mt-1 text-xs text-gray-500">Deixe em branco para manter a senha atual.</p>
+        }
+      </div>
+
+      <!-- Botões de Ação -->
+      <div class="flex justify-end space-x-4 pt-4">
+        <button 
+          type="button" 
+          routerLink="/users"
+          class="px-6 py-2 border border-gray-300 rounded-md shadow-sm text-sm font-medium text-gray-700 bg-white hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-500"
+        >
+          Cancelar
+        </button>
+        <button 
+          type="submit" 
+          [disabled]="userForm.invalid || isSubmitting()" 
+          class="flex items-center justify-center px-6 py-2 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-red-600 hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-red-500 disabled:bg-red-400"
+        >
+          @if (isSubmitting()) {
+            <app-spinner></app-spinner>
+            <span>Salvando...</span>
+          } @else {
+            <span>{{ isEditMode() ? 'Salvar' : 'Criar' }}</span>
+          }
+        </button>
+      </div>
+    </form>
+  }
+</div>

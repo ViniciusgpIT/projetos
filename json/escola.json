@@ -1,0 +1,86 @@
+{
+  "alunos": [
+    {
+      "id": "67a6e351-a191-4e11-8dfd-dc4c88c3bf12",
+      "nome": "Vitones",
+      "matricula": "123abc456",
+      "email": "vitones@email.com",
+      "turma": "5 IT Lindos"
+    },
+    {
+      "id": "d4318cfb-0560-479a-acd6-a8a447fcc51f",
+      "nome": "Vinicius",
+      "matricula": "456edf123",
+      "email": "vinicius@email.com",
+      "turma": "5 IT Lindos"
+    },
+    {
+      "id": "c8fb3303-f33e-455c-a845-640568436902",
+      "nome": "Theteo",
+      "matricula": "123edf456",
+      "email": "theozin@email.com",
+      "turma": "5 IT Lindos"
+    },
+    {
+      "id": "b3232d3e-4ef4-425a-92c0-39fb621c55dd",
+      "nome": "Rafinha",
+      "matricula": "213asd123",
+      "email": "seila@naosei.com",
+      "turma": "4 IT Lindos"
+    },
+    {
+      "id": "81298438-4f9d-4644-9f53-dcc4dce78ca6",
+      "nome": "Rodrigo",
+      "matricula": "423asf532",
+      "email": "rodrigo@email.com",
+      "turma": "4 IT Lindos"
+    }
+  ],
+  "registrosPresenca": [
+    {
+      "id": "10d50a4d-3a1f-47be-a5c9-5ff7b1f31a2f",
+      "alunoId": "67a6e351-a191-4e11-8dfd-dc4c88c3bf12",
+      "alunoNome": "Vitones",
+      "alunoMatricula": "123abc456",
+      "data": "2025-10-29",
+      "turma": "5 IT Lindos",
+      "status": "Presente"
+    },
+    {
+      "id": "32950d5e-05b5-48a8-994d-60b9ac4cb387",
+      "alunoId": "d4318cfb-0560-479a-acd6-a8a447fcc51f",
+      "alunoNome": "Vinicius",
+      "alunoMatricula": "456edf123",
+      "data": "2025-10-29",
+      "turma": "5 IT Lindos",
+      "status": "Presente"
+    },
+    {
+      "id": "c1078248-fabd-41e8-9229-51834a5561eb",
+      "alunoId": "c8fb3303-f33e-455c-a845-640568436902",
+      "alunoNome": "Theteo",
+      "alunoMatricula": "123edf456",
+      "data": "2025-10-29",
+      "turma": "5 IT Lindos",
+      "status": "Atrasado"
+    },
+    {
+      "id": "9d0e9cef-a802-4a35-9028-962f7e0801ab",
+      "alunoId": "b3232d3e-4ef4-425a-92c0-39fb621c55dd",
+      "alunoNome": "Rafinha",
+      "alunoMatricula": "213asd123",
+      "data": "2025-10-29",
+      "turma": "4 IT Lindos",
+      "status": "Presente"
+    },
+    {
+      "id": "e833f64e-8ffb-45fa-a088-789f70f03ee2",
+      "alunoId": "81298438-4f9d-4644-9f53-dcc4dce78ca6",
+      "alunoNome": "Rodrigo",
+      "alunoMatricula": "423asf532",
+      "data": "2025-10-29",
+      "turma": "4 IT Lindos",
+      "status": "Presente"
+    }
+  ]
+}

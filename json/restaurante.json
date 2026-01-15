@@ -1,0 +1,108 @@
+{
+  "cardapio": [
+    {
+      "id": "abc1",
+      "nome": "Hambúrguer Clássico",
+      "categoria": "Prato",
+      "preco": 25.9
+    },
+    {
+      "id": "abc2",
+      "nome": "Refrigerante Lata",
+      "categoria": "Bebida",
+      "preco": 6.5
+    },
+    {
+      "id": "abc3",
+      "nome": "Batata Frita",
+      "categoria": "Acompanhamento",
+      "preco": 15
+    },
+    {
+      "id": "abc4",
+      "nome": "Cerveja Long Neck",
+      "categoria": "Bebida",
+      "preco": 12
+    },
+    {
+      "id": "abc5",
+      "nome": "Petit Gâteau",
+      "categoria": "Sobremesa",
+      "preco": 18.5
+    }
+  ],
+  "comandas": [
+    {
+      "id": "xyz1",
+      "mesa": 5,
+      "cliente": "Lucas Andrade",
+      "status": "Aberta",
+      "itens": [
+        {
+          "produtoId": "abc1",
+          "quantidade": 2
+        },
+        {
+          "produtoId": "abc2",
+          "quantidade": 2
+        }
+      ]
+    },
+    {
+      "id": "xyz2",
+      "mesa": 3,
+      "cliente": "Marina Costa",
+      "status": "Encerrada",
+      "itens": [
+        {
+          "produtoId": "abc4",
+          "quantidade": 3
+        },
+        {
+          "produtoId": "abc5",
+          "quantidade": 1
+        }
+      ]
+    },
+    {
+      "id": "b1c5",
+      "mesa": "1",
+      "cliente": "Matheus Desgraçado",
+      "status": "Aberta",
+      "itens": [
+        {
+          "produtoId": "abc1",
+          "quantidade": 1
+        }
+      ]
+    },
+    {
+      "id": "84fc",
+      "mesa": "2",
+      "cliente": "Vinicius",
+      "status": "Aberta",
+      "itens": [
+        {
+          "produtoId": "abc1",
+          "quantidade": 1
+        },
+        {
+          "produtoId": "abc2",
+          "quantidade": 1
+        },
+        {
+          "produtoId": "abc3",
+          "quantidade": 1
+        },
+        {
+          "produtoId": "abc2",
+          "quantidade": 1
+        },
+        {
+          "produtoId": "abc2",
+          "quantidade": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+<div class="flex flex-col min-h-screen bg-[#595959]">
+  <!-- Cabeçalho da página de login -->
+  <header class="w-full bg-black text-white p-4 shadow-md flex-shrink-0">
+    <div class="flex items-center">
+      <!-- Logo "IT Lean" com o "IT" em um círculo vermelho -->
+      <span class="text-2xl font-bold text-white bg-red-600 rounded-full w-10 h-10 flex items-center justify-center">IT</span>
+      <span class="text-2xl font-bold text-white ml-2">Lean</span>
+    </div>
+  </header>
+
+  <!-- Conteúdo principal centralizado -->
+  <main class="flex-grow flex items-center justify-center p-4">
+    <div class="w-full max-w-md p-8 space-y-6 bg-white rounded-2xl shadow-lg">
+      <div class="text-center">
+        <!-- Tag "Login" conforme a imagem -->
+        <span class="text-black text-sm font-medium px-2.5 py-0.5 rounded-full">Login</span>
+      </div>
+      <form [formGroup]="loginForm" (ngSubmit)="onSubmit()" class="space-y-6">
+        <div>
+          <label for="email" class="text-sm font-medium text-gray-700">Username</label>
+          <input 
+            id="email" 
+            formControlName="email" 
+            type="email" 
+            required 
+            class="w-full px-4 py-2 mt-2 text-base text-gray-700 placeholder-gray-400 bg-gray-100 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent"
+            placeholder="seu@email.com"
+          />
+        </div>
+        <div>
+          <input placeholder="senha"
+            id="password" 
+            formControlName="password" 
+            type="password" 
+            required 
+            class="w-full px-4 py-2 mt-2 text-base text-gray-700 placeholder-black bg-gray-100 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent"
+          />
+        </div>
+        <div>
+          <button 
+            type="submit" 
+            [disabled]="loginForm.invalid || isLoading()" 
+            class="flex items-center justify-center w-full px-4 py-3 font-semibold text-white bg-red-600 rounded-lg hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-red-500 disabled:bg-red-400 disabled:cursor-not-allowed transition-colors duration-300"
+          >
+            @if (isLoading()) {
+              <app-spinner></app-spinner>
+              <span>Autenticando...</span>
+            } @else {
+              <span>Entrar</span>
+            }
+          </button>
+        </div>
+      </form>
+    </div>
+  </main>
+</div>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula2</title>
+    <link href="./Aula2.css" rel="stylesheet" />
+</head>
+
+<body>
+    <section>
+        <form action="/">
+            <div>
+                <label for="CampoNome"> Nome Completo: </label>
+                <input type="text" id="CampoNome">
+            </div>
+            <div>
+                <label for="CampoEmail"> E-mail: </label>
+                <input type="email" id="CampoEmail">
+            </div>
+            <div>
+                <label for="CampoSenha"> Senha: </label>
+                <input type="password" id="CampoSenha">
+            </div>
+            <div>
+                <label for="CampoData"> Data: </label>
+                <input type="date" id="CampoData">
+            </div>
+            <div>
+                <label for="CampoDescrição"> Descrição: </label>
+                <textarea id="CampoDescrição" rows="5"> </textarea>
+            </div>
+            <div>
+                <p> Selecione um transporte: </p>
+                <div>
+                    <input type="radio" id="OpçaoCarro" name="transporte">
+                    <label for="OpçaoCarro">Carro</label>
+                </div>
+                <div>
+                    <input type="radio" id="OpçaoMoto" name="transporte">
+                    <label for="OpçaoMoto">Moto</label>
+                </div>
+                <div>
+                    <input type="radio" id="OpçaoBicicleta" name="transporte">
+                    <label for="OpçaoBicicleta">Bicileta</label>
+                </div>
+            </div>
+
+            <div>
+                <label for="CampoIdade">Idade</label>
+                <input type="number" id="CampoIdade" max="120" min="0"/> 
+            </div>
+            <div>
+                <label for="CampoCEP">CEP</label>
+                <input type="text" id="CampoCEP" maxlength="9" placeholder="Digite seu CEP"/>
+            </div>
+        </form>
+    </section>
+</body>
+
+</html>

@@ -1,0 +1,38 @@
+/*seletor {
+propriedade: valor;
+propriedade: valor;
+propriedade: valor;
+}*/
+*{
+margin: 0;
+margin-bottom: 10px;
+}
+
+h1{
+    color: red;
+    background-color: aqua;
+}
+
+div{
+    background-color: olive;
+}
+
+#BlocoNoticiaDestaque{
+    background-color: blue;
+    color: rgb(255, 255, 255);
+    padding: 5px;
+    width: 75%;
+    margin-bottom: 0%;
+}
+
+.categoriaNoticia{
+    border: 1px solid rebeccapurple;
+}
+
+.blocoCategorias{
+    width: 50%;
+}
+
+div{
+    background-color: greenyellow;
+}

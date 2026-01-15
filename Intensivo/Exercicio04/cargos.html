@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciar Cargos</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+
+        .header-bg {
+            background: linear-gradient(135deg, #0062cc 0%, #0096ff 100%);
+            color: white;
+        }
+
+        .card-shadow {
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .required:after {
+            content: " *";
+            color: red;
+        }
+
+        .btn-action {
+            margin-right: 5px;
+            margin-bottom: 5px;
+        }
+
+        .table-container {
+            overflow-x: auto;
+        }
+
+        .badge-gestor {
+            background-color: #17a2b8;
+            color: white;
+        }
+
+        .badge-nao-gestor {
+            background-color: #6c757d;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header-bg">
+        <div class="container py-4">
+            <div class="d-flex justify-content-between align-items-center">
+                <div>
+                    <h1 class="mb-0">Sistema de Férias</h1>
+                    <p class="mb-0 mt-1">Gerenciar Cargos</p>
+                </div>
+                <div>
+                    <button type="button" class="btn btn-outline-light"
+                        onclick="window.location = './listaDeFerias.html'">
+                        <i class="fas fa-arrow-left mr-1"></i> Voltar para Lista
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container my-4">
+        <!-- Botão Adicionar -->
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h4>Lista de Cargos</h4>
+            <button type="button" class="btn btn-primary" onclick="abrirModalAdicionar()">
+                <i class="fas fa-plus mr-1"></i> Adicionar Cargo
+            </button>
+        </div>
+
+        <!-- Tabela de Cargos -->
+        <div class="card card-shadow">
+            <div class="card-body p-0">
+                <div class="table-container">
+                    <table class="table table-hover mb-0">
+                        <thead class="thead-light">
+                            <tr>
+                                <th scope="col">Nome do Cargo</th>
+                                <th scope="col">É Gestor?</th>
+                                <th scope="col" class="text-center">Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody id="corpoDaTabela">
+                            <!-- Os dados serão inseridos aqui via JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal para Adicionar/Editar Cargo -->
+    <div class="modal fade" id="modalCargo" tabindex="-1" role="dialog" aria-labelledby="modalCargoLabel"
+        aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalCargoLabel">Adicionar Cargo</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <form id="formCargo">
+                        <input type="hidden" id="cargoId">
+                        <div class="form-group">
+                            <label for="nome" class="required">Nome do Cargo</label>
+                            <input type="text" class="form-control" id="nome" placeholder="Digite o nome do cargo"
+                                required>
+                            <div class="invalid-feedback">
+                                Por favor, informe um nome com pelo menos 3 caracteres.
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="gestor">
+                                <label class="form-check-label" for="gestor">
+                                    É Gestor?
+                                </label>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Cancelar</button>
+                    <button type="button" class="btn btn-primary" onclick="salvarCargo()">Salvar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts do Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
+        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct"
+        crossorigin="anonymous"></script>
+    <!-- SweetAlert -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <!-- Script da aplicação -->
+    <script src="./cargos.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,14 @@
+
+<div 
+  role="status" 
+  [class.w-4]="size() === 'sm'" 
+  [class.h-4]="size() === 'sm'"
+  [class.w-8]="size() === 'lg'" 
+  [class.h-8]="size() === 'lg'"
+  [class.mr-2]="size() === 'sm'"
+  class="animate-spin rounded-full border-2 border-solid border-current border-r-transparent align-[-0.125em] text-white motion-reduce:animate-[spin_1.5s_linear_infinite]"
+>
+  <span class="!absolute !-m-px !h-px !w-px !overflow-hidden !whitespace-nowrap !border-0 !p-0 ![clip:rect(0,0,0,0)]">
+    Carregando...
+  </span>
+</div>

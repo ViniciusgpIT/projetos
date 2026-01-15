@@ -1,0 +1,16 @@
+* {
+    color: white;
+    margin-bottom: 0px;
+    background-color: 
+    rgb(39, 34, 34);
+    text-align: center;
+}
+#botao{
+    padding: 10px;
+    margin-bottom: 5px;
+    background-color: olivedrab;
+    width: 25%;
+    text-align: center;
+    margin-left: 37.5%;
+    margin-top: 0px;
+}

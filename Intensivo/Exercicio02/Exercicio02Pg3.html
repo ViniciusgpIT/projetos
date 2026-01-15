@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciamento de Categoriasa</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+</head>
+
+<body style="background-color: aqua;">
+    <section class="container">
+        <header style="text-align: center;">
+            <h1>Edição de Categorias</h1>
+        </header>
+        <div>
+            <label for="campoCategoria"><button class="btn btn-primary" id="botaoCategoria" type="button">Criar
+                    Categoria</button></label>
+            <input type="text" id="campoCategoria" placeholder="Ex:Programação">
+        </div>
+        <hr />
+        <div>
+            <table class="table table-bordered table-dark">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nome</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="corpoTabelaCategorias">
+                </tbody>
+            </table>
+        </div>
+        <div>
+            <button class="btn btn-primary" type="button"
+                onclick="window.location = './Exercicio02Pg1.html';localStorage.clear()">Voltar</button>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./Exercicio02Pg3.js"></script>
+</body>
+
+</html>

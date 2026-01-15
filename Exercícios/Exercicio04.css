@@ -1,0 +1,20 @@
+table {
+    border-collapse: collapse;
+}
+
+table.tabelaFuncionarios thead tr th,
+table.tabelaFuncionarios tbody tr td,
+table.tabelaFuncionarios tfoot tr th {
+    border: 1px solid black;
+    text-align: center;
+    background-color: beige;
+    width: 10ch;
+}
+table.tabelaHorarioEscolar thead tr th,
+table.tabelaHorarioEscolar tbody tr td,
+table.tabelaHorarioEscolar tbody tr th {
+    border: 1px solid black;
+    text-align: center;
+    background-color: rgb(189, 246, 246);
+    width: 10ch;
+}

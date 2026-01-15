@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+</head>
+
+<body>
+    <h1>Loja Online</h1>
+    <section>
+        <div>
+            <label for="nomeProduto"></label>
+            <input type="text" id="nomeProduto" placeholder="Nome do Produto">
+        </div>
+        <div>
+            <label for="preçoUniProduto"></label>
+            <input type="number" id="preçoUniProduto" placeholder="Valor de cada unidade">
+        </div>
+        <div>
+            <label for="quantidadeProduto"></label>
+            <input type="number" id="quantidadeProduto" placeholder="Quantidade de Itens">
+        </div>
+        <button type="button" onclick="">Criar Produto</button>
+    </section>
+    <section>
+        <div>
+            <table class="table table-hover table-dark">
+                <thead>
+                    <tr>
+                        <th class="col-3">Nome</th>
+                        <th class="col-3">Quantidade</th>
+                        <th class="col-3">Valor da Unidade</th>
+                    </tr>
+                </thead>
+                <tbody id="corpoDaTabela">
+                </tbody>
+                <tfoot id="peDaTabela">
+
+                </tfoot>
+            </table>
+        </div>
+    </section>
+
+
+
+
+
+    <script src="./Ex03.js"></script>
+</body>
+
+</html>

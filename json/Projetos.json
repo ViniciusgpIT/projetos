@@ -1,0 +1,120 @@
+{
+  "projetos": [
+    {
+      "id": "avf2",
+      "projeto": "AMS Intranet Marfrig",
+      "clienteId": "oosa",
+      "gestorId": "jhy6",
+      "dataInicio": "2024-08-12T12:00:00.000Z",
+      "dataFim": "2026-08-11T12:00:00.000Z",
+      "orcamento": 400000
+    },
+    {
+      "id": "pw9g6rtwy7",
+      "projeto": "AMS IntraNet Gol",
+      "clienteId": "clkx5y811t",
+      "gestorId": "colabjln0dbrah",
+      "orcamento": 350000,
+      "dataInicio": "2026-01-01T00:00:00.000Z",
+      "dataFim": "2026-02-28T00:00:00.000Z"
+    },
+    {
+      "projeto": "AMS Intranet Be8",
+      "clienteId": "c26mg45d7i",
+      "gestorId": "colabjln0dbrah",
+      "orcamento": 600000,
+      "dataInicio": "2026-01-01T00:00:00.000Z",
+      "dataFim": "2026-04-01T00:00:00.000Z",
+      "id": "pwixs8iz39"
+    },
+    {
+      "projeto": "ChatBot Be8",
+      "clienteId": "c26mg45d7i",
+      "gestorId": "jhy6",
+      "orcamento": 200000,
+      "dataInicio": "2026-01-01T00:00:00.000Z",
+      "dataFim": "2026-05-31T00:00:00.000Z",
+      "id": "pd72bdtklu"
+    },
+    {
+      "id": "pmuoqjgnoy",
+      "projeto": "Suporte iCloud",
+      "clienteId": "c0gywr6ick",
+      "gestorId": "colabjln0dbrah",
+      "orcamento": 1000000,
+      "dataInicio": "2025-11-10T00:00:00.000Z",
+      "dataFim": "2026-11-10T00:00:00.000Z"
+    }
+  ],
+  "colaboradores": [
+    {
+      "id": "po99",
+      "nomeCompleto": "Jefferson Cardoso",
+      "cargo": "Comercial"
+    },
+    {
+      "id": "jhy6",
+      "nomeCompleto": "Eduardo Araújo",
+      "cargo": "Gestor"
+    },
+    {
+      "nomeCompleto": "Vinicius Padilha",
+      "cargo": "Comercial",
+      "id": "colabm34wlurzw"
+    },
+    {
+      "id": "colabjln0dbrah",
+      "nomeCompleto": "Matheus Pinheiro",
+      "cargo": "Gestor"
+    },
+    {
+      "nomeCompleto": "Lucas Silva",
+      "cargo": "Gestor",
+      "id": "colablwxojw0bx"
+    }
+  ],
+  "clientes": [
+    {
+      "cliente": "Marfrig",
+      "comercialId": "po99",
+      "dataEntrada": "2023-06-10T00:00:00.000Z",
+      "ativo": true,
+      "id": "oosa"
+    },
+    {
+      "cliente": "Bauducco",
+      "comercialId": "po99",
+      "dataEntrada": "2023-03-15T00:00:00.000Z",
+      "ativo": false,
+      "id": "czygrzihg0"
+    },
+    {
+      "cliente": "Gol",
+      "comercialId": "colabm34wlurzw",
+      "dataEntrada": "2018-06-18T00:00:00.000Z",
+      "ativo": true,
+      "id": "clkx5y811t"
+    },
+    {
+      "cliente": "Carrefour",
+      "comercialId": "colabm34wlurzw",
+      "dataEntrada": "2020-01-01T00:00:00.000Z",
+      "ativo": false,
+      "id": "chno8ei3bt"
+    },
+    {
+      "id": "c26mg45d7i",
+      "cliente": "Be8",
+      "comercialId": "colablwxojw0bx",
+      "dataEntrada": "2025-10-22T00:00:00.000Z",
+      "ativo": true
+    },
+    {
+      "id": "c0gywr6ick",
+      "cliente": "Apple",
+      "comercialId": "colablwxojw0bx",
+      "dataEntrada": "2025-11-04T00:00:00.000Z",
+      "ativo": true
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+table{
+    background-color: rgb(207, 214, 214);
+    border-collapse: collapse;
+    table-layout: auto;
+}
+table.tabelaProdutos thead tr th,
+table.tabelaProdutos tbody tr td,
+table.tabelaProdutos tfoot tr th,
+table.tabelaProdutos tfoot tr td{
+    border: 1px solid black;
+    text-align: center;
+    width: 12ch;
+    padding: 2px;
+   }

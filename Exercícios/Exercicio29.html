@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <section>
+        <div>
+            <table style="padding: 10% 5% 10% 5%" class="table table-bordered table-dark">
+                <thead>
+                    <tr>
+                        <th colspan="3">
+                            <h1>Empresa</h1>
+                        <th style="text-align: center;"><button type="button" class="btn btn-info"
+                                onclick="document.getElementById('tabela2').innerHTML =''">Limpar Filtro</button></th>
+                        </th>
+                    </tr>
+                    <tr>
+                        <th>ID</th>
+                        <th>Departamento</th>
+                        <th>Local</th>
+                        <th>Ver Funcionários</th>
+
+                    </tr>
+                </thead>
+                <tbody id="corpoDaTabela">
+                </tbody>
+            </table>
+        </div>
+        <hr />
+        <div id="tabela2">
+        </div>
+    </section>
+    <script src="./Exercicio29.js"></script>
+</body>
+
+</html>

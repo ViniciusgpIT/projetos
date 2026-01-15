@@ -1,0 +1,99 @@
+{
+  "categorias": [
+    {
+      "id": "abc1",
+      "nome": "Programação"
+    },
+    {
+      "id": "abc2",
+      "nome": "Design"
+    },
+    {
+      "id": "abc3",
+      "nome": "Marketing"
+    },
+    {
+      "id": "abc4",
+      "nome": "Negócios"
+    },
+    {
+      "id": "abc5",
+      "nome": "Fotografia"
+    }
+  ],
+  "mentores": [
+    {
+      "id": "xyz1",
+      "nome": "Carlos Silva",
+      "especialidade": "JavaScript",
+      "email": "carlos@cursos.com",
+      "experiencia": 6
+    },
+    {
+      "id": "xyz2",
+      "nome": "Ana Ribeiro",
+      "especialidade": "Design UI/UX",
+      "email": "ana@cursos.com",
+      "experiencia": 4
+    },
+    {
+      "id": "xyz3",
+      "nome": "Paulo Souza",
+      "especialidade": "Marketing Digital",
+      "email": "paulo@cursos.com",
+      "experiencia": 8
+    },
+    {
+      "nome": "Juliana Lima",
+      "especialidade": "Gestão e Liderança",
+      "email": "juliana@cursos.com",
+      "experiencia": "10",
+      "id": "xyz4"
+    },
+    {
+      "id": "4730",
+      "nome": "Matheus Pinheiro",
+      "especialidade": "Deixar os IT Lindos doidos",
+      "email": "euseila@naosei.com",
+      "experiencia": "7"
+    }
+  ],
+  "cursos": [
+    {
+      "id": "vwq1",
+      "titulo": "JavaScript para Iniciantes",
+      "categoriaId": "abc1",
+      "mentorId": "xyz1",
+      "preco": 199.9,
+      "cargaHoraria": 20,
+      "nivel": "Iniciante"
+    },
+    {
+      "id": "vwq2",
+      "titulo": "UI Design Moderno",
+      "categoriaId": "abc2",
+      "mentorId": "xyz2",
+      "preco": 249.9,
+      "cargaHoraria": 18,
+      "nivel": "Intermediário"
+    },
+    {
+      "id": "vwq3",
+      "titulo": "Gestão de Tráfego Pago",
+      "categoriaId": "abc3",
+      "mentorId": "xyz3",
+      "preco": 299.9,
+      "cargaHoraria": 25,
+      "nivel": "Avançado"
+    },
+    {
+      "id": "17f1",
+      "titulo": "Intensivo BRABO",
+      "categoriaId": "abc1",
+      "preco": "1000000000",
+      "mentorId": "4730",
+      "nivel": "Iniciante",
+      "cargaHoraria": "200"
+    }
+  ]
+}

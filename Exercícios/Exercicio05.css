@@ -1,0 +1,27 @@
+html{
+    margin: 15px 50px 15px 50px;
+    background-color:blueviolet ;
+}
+table{
+    border-collapse: collapse;
+    background-color:white;
+    border-radius: 20px;
+    border: 1px solid blueviolet;
+    width: 100ch;
+    overflow: hidden;
+}
+table tbody tr:nth-child(even){
+    background-color: rgb(237, 235, 231);
+}
+table thead {
+    background-color: rgb(47, 7, 85);
+    color: white ;
+}
+table tbody tr {
+    text-align: center;
+    color: rgb(103, 103, 103);
+    line-height: 25px;
+}
+body{
+    margin: 5% 25% auto 25%;
+}

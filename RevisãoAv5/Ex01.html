@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestão de Biblioteca</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+</head>
+
+<body>
+    <h1>Gestão da Biblioteca</h1>
+    <section>
+        <!-- <div>
+            <label for="livroTitulo">Título</label>
+            <input type="text" id="livroTitulo">
+        </div>
+        <div>
+            <label for="livroAutor">Autor</label>
+            <input type="text" id="livroAutor">
+        </div> -->
+        <div class="input-group">
+            <div class="input-group-prepend">
+                <span class="input-group-text">Título e Autor</span>
+            </div>
+            <input type="text" aria-label="Título" class="form-control" id="livroTitulo">
+            <input type="text" aria-label="Autor" class="form-control" id="livroAutor">
+        </div>
+        <div>
+            <button class="btn btn-info" type="button" onclick="adicionarLivro()">Adicionar Livro</button>
+        </div>
+    </section>
+    <section>
+        <div>
+            <table class="table table-hover table-dark">
+                <thead>
+                    <tr>
+                        <th class="col-3">Título</th>
+                        <th class="col-3">Autor</th>
+                        <th class="col-3">Disponibilidade</th>
+                        <th class="col-3" style="text-align: center;">Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="corpoDaTabela">
+                </tbody>
+            </table>
+        </div>
+    </section>
+    <script src="./Ex01.js"></script>
+</body>
+
+</html>

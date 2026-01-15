@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+</head>
+
+<body>
+    <section>
+        <div>
+            <label for="nomeCompleto">Nome Completo:</label>
+            <input type="text" id="nomeCompleto" />
+        </div>
+        <div>
+            <label for="emailCadastro"> E-mail:</label>
+            <input type="email" id="emailCadastro" />
+        </div>
+        <div>
+            <label for="telefoneCadastro">Telefone:</label>
+            <input type="tel" id="telefoneCadastro" />
+        </div>
+        <div>
+            <label for="cepCadastro">Insira o CEP:</label>
+            <input type="text" id="cepCadastro" maxlength="8" />
+            <button type="button" class="btn btn-info" onclick="buscaCEP()">Buscar CEP</button>
+        </div>
+        <div>
+            <label for="ruaCadrasto">Rua:</label>
+            <input type="text" id="ruaCadrasto" />
+        </div>
+        <div>
+            <label for="bairroCadastro">Bairro:</label>
+            <input type="text" id="bairroCadastro" />
+        </div>
+        <div>
+            <label for="cidadeCadastro">Cidade:</label>
+            <input type="text" id="cidadeCadastro" />
+        </div>
+        <div>
+            <label for="estadoCadastro">Estado:</label>
+            <input type="text" id="estadoCadastro" />
+        </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./Exercicio26.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listando Vendedores</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <section>
+        <div style="text-align: center;">
+            <label for="campoUnidade">Informe a unidade desejada:</label>
+            <input type="text" id="campoUnidade" minlength="3" />
+            <button type="button" class="btn btn-info" onclick="carregarTabela1()">Filtrar Por Unidade</button>
+        </div>
+    </section>
+    <hr />
+    <section>
+        <div class="container text-center">
+            <table class="table table-bordered table-dark">
+                <thead style="text-align: center;">
+                    <tr>
+                        <th colspan="5">
+                            <h1>Lista de Vendedores</h1>
+                        </th>
+                    </tr>
+                    <tr>
+                        <th class="col-2">ID do Vendedor</th>
+                        <th class="col-2">Nome</th>
+                        <th class="col-2">Unidade</th>
+                        <th class="col-2">Comissão em %</th>
+                        <th> <button type="button" class="btn btn-info" onclick="document.getElementById('corpoDaTabela2').innerHTML = '',document.getElementById('resultadoDeVendas').innerHTML =''">Limpar Filtro de Vendas</button></th>
+                    </tr>
+                </thead>
+                <tbody style="text-align: center;" id="corpoDaTabela1"></tbody>
+            </table>
+        </div>
+        <div class="container text-center">
+            <table class="table table-bordered table-dark">
+                <thead>
+                    <tr>
+                        <th>ID da Venda</th>
+                        <th>Valor da Venda</th>
+                        <th>Data</th>
+                    </tr>
+                </thead>
+                <tbody id="corpoDaTabela2"></tbody>
+            </table>
+            <p style="text-align: center;" id="resultadoDeVendas"></p>
+        </div>
+    </section>
+
+    <script src="./Avaliacao06Ex01.js"></script>
+</body>
+
+</html>

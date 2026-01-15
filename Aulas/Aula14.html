@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+</head>
+
+<body>
+    <section>
+        <div class="container center">
+            <div>
+                <label for="campoNome">Nome</label>
+                <input class="form-control" type="text" id="campoNome">
+            </div>
+            <div>
+                <label for="campoPreco">Preço</label>
+                <input class="form-control" type="text" id="campoPreco">
+            </div>
+            <div>
+                <label for="campoCategoria">Categoria</label>
+                <input class="form-control" type="text" id="campoCategoria">
+            </div>
+            <div>
+                <label for="campoEstoque">Estoque</label>
+                <input class="form-control" type="text" id="campoEstoque">
+            </div>
+            <button type="button" onclick="criaProdutos()">Criar Produto</button>
+        </div>
+        <hr />
+        <div class="container text-center">
+            <table class="table table-bordered table-dark">
+                <tr>
+                    <th>ID</th>
+                    <th>Nome</th>
+                    <th>Preço</th>
+                    <th>Categoria</th>
+                    <th>Estoque</th>
+                </tr>
+                <tbody id="corpoTabela">
+                </tbody>
+            </table>
+        </div>
+        <hr />
+        <div id="formularioEdicao" style="display: none;" class="container center">
+            <h2>Editar Produtos</h2>
+            <div>
+                <label for="campoEditNome">Nome</label>
+                <input class="form-control" type="text" id="campoEditNome">
+            </div>
+            <div>
+                <label for="campoEditPreco">Preço</label>
+                <input class="form-control" type="text" id="campoEditPreco">
+            </div>
+            <div>
+                <label for="campoEditCategoria">Categoria</label>
+                <input class="form-control" type="text" id="campoEditCategoria">
+            </div>
+            <div>
+                <label for="campoEditEstoque">Estoque</label>
+                <input class="form-control" type="text" id="campoEditEstoque">
+            </div>
+            <button type="button" onclick="editaProduto(id)">Editar Produto</button>
+        </div>
+    </section>
+    
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./Aula14.js"></script>
+</body>
+
+</html>

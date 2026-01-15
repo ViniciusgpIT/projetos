@@ -1,0 +1,224 @@
+/* Estilos globais e reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Estilos do Cabeçalho (Header) */
+.header {
+    text-align: center;
+    padding: 40px 0 20px;
+}
+
+.header h1 {
+    font-weight: 600;
+    color: #2c3e50;
+    font-size: 2.2em;
+}
+
+/* Estilos da Seção em Destaque */
+.featured-recipe {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.featured-recipe img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.recipe-content {
+    padding: 25px;
+}
+
+.recipe-content h2 {
+    font-size: 1.8em;
+    color: #e67e22;
+    margin-bottom: 10px;
+}
+
+.recipe-details {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+    color: #7f8c8d;
+    font-size: 0.9em;
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: #e67e22;
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #d35400;
+}
+
+/* Estilos da Seção de Outras Receitas */
+.other-recipes {
+    margin-top: 40px;
+}
+
+.section-title {
+    text-align: left;
+    font-weight: 600;
+    font-size: 1.5em;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+.recipe-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.recipe-card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+.recipe-card img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    flex-grow: 1;
+    padding: 15px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.card-content h3 {
+    font-size: 1.2em;
+    color: #555;
+}
+
+.card-details {
+    color: #999;
+    font-size: 0.8em;
+    margin: 5px 0;
+}
+
+.btn-secondary {
+    align-self: flex-end;
+    background-color: #e67e22;
+    color: #fff;
+    padding: 8px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.9em;
+    transition: background-color 0.3s;
+}
+
+.btn-secondary:hover {
+    background-color: #d35400;
+}
+
+/* Estilos do Rodapé (Footer) */
+.footer {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    padding: 40px 20px 20px;
+    margin-top: 40px;
+}
+
+.footer-content {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #4a6582;
+}
+
+.footer-content h3 {
+    margin-bottom: 15px;
+    color: #e67e22;
+    font-weight: 600;
+}
+
+.about-us, .quick-links {
+    max-width: 400px;
+}
+
+.quick-links ul {
+    list-style: none;
+}
+
+.quick-links a {
+    color: #bdc3c7;
+    text-decoration: none;
+    transition: color 0.3s;
+    line-height: 1.8;
+}
+
+.quick-links a:hover {
+    color: #fff;
+}
+
+.copyright {
+    text-align: center;
+    font-size: 0.8em;
+    color: #95a5a6;
+    margin-top: 20px;
+}
+
+/* Media queries para adaptar o layout em telas menores */
+@media (max-width: 600px) {
+    .featured-recipe, .recipe-card {
+        flex-direction: column;
+    }
+    .recipe-card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+    .card-content {
+        padding: 15px;
+        align-items: center;
+        text-align: center;
+    }
+    .btn-secondary {
+        align-self: center;
+    }
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Admin IT Lean",
+  "description": "Uma aplicação de admin para gerenciar usuários, replicando a interface de um sistema de gestão. Inclui autenticação, listagem, criação, edição e exclusão de usuários.",
+  "requestFramePermissions": []
+}

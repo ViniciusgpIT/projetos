@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <header>
+        <h1>Produtos da Lojinha</h1>
+    </header>
+    <div>
+        <table class="table table-bordered table-dark">
+            <thead>
+                <tr>
+                    <th colspan="2">ID</th>
+                    <th colspan="2">Nome</th>
+                    <th colspan="2">Categoria</th>
+                    <th colspan="2">Preço</th>
+                    <th colspan="2">Tamanho</th>
+                    <th colspan="2">Estoque</th>
+                    <th><button class="btn btn-info" type="button" onclick="window.location = './Exercicio01Pg02.html';localStorage.clear()">Novo Produto </button></th>
+                </tr>
+            </thead>
+            <tbody id="corpoTabelaProds">
+            </tbody>
+        </table>
+        <button class="btn btn-info" type="button"
+            onclick="localStorage.clear();window.location ='./Exercicio01Pg03.html'">Gerenciar Categorias</button>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./Exercicio01Pg01.js"></script>
+</body>
+
+</html>

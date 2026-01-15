@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetos de Uma Empresa</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+</head>
+<body>
+    <header>
+        <h1>Gerenciador de Projetos</h1>
+    </header>
+    <section>
+        <div>
+            <label for="nomeProjeto"></label>
+            <input type="text" id="nomeProjeto" placeholder="Nome Do Projeto">
+        </div>
+         <div>
+            <label for="nomeCliente"></label>
+            <input type="text" id="nomeCliente" placeholder="Nome Do Cliente">
+        </div>
+        <div>
+            <label for="orcamentoIni"></label>
+            <input type="number" id="orcamentoIni" placeholder="Valor inicial do Orçamento">
+        </div>
+        <div>
+            <label for="valorGastp"></label>
+            <input type="number" id="valorGastp" placeholder="Valor inicial Gasto">
+        </div>
+        <div>
+            <label for="nomeResponsavel"></label>
+            <input type="text" id="nomeResponsavel" placeholder="Nome Do Responsável">
+        </div>
+        <button type="button" class="btn btn-primary" onclick="criarProjeto()">Criar Projeto</button>
+    </section>
+    <hr />
+    <section>
+        <div>
+            <table class="table table-hover table-dark">
+                <thead>
+                    <tr>
+                        <td class="col-2">Nome</td>
+                        <td class="col-2">Cliente</td>
+                        <td class="col-2">Responsável</td>
+                        <td class="col-2">Orçamento inicial</td>
+                        <td class="col-2">Valor gasto</td>
+                        <td class="col-2">Saldo</td>
+                        <td class="col-2">Status</td>
+                    </tr>
+                </thead>
+                <tbody id="corpoDaTabela">
+                </tbody>
+            </table>
+        </div>
+        <p id="resumo"></p>
+    </section>
+    <script src="./Avaliacao05Ex02.js"></script>
+</body>
+</html>

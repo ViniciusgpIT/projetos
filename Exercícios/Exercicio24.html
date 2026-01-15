@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <section>
+        <h2>Adição de produto</h2>
+        <div>
+            <label for="">Nome do produto</label>
+            <input type="text" id="campoNomeProd" />
+        </div>
+        <div>
+            <label for="">Estoque inicial do produto</label>    
+            <input type="number" id="campoEstoqueProd" />
+        </div>
+        <div>
+            <label for="">Preço do produto</label>    
+            <input type="number" id="campoPrecoProd" />
+        </div>
+        <button type="button" onclick="adicionaProduto()">Adicionar Produto</button>
+        <div>
+            <table style = "text-align: center; border: 2px solid black;">
+                <thead>
+                    <tr>
+                        <th style="border: 1px solid black;">
+                            Item
+                        </th>
+                        <th style="border: 1px solid black;">
+                            Estoque
+                        </th>
+                        <th style="border: 1px solid black;">
+                            Preço
+                        </th>
+                         <th style="border: 1px solid black;">
+                            Vender
+                        </th>
+                         <th style="border: 1px solid black;">
+                            Repor
+                        </th>
+                    </tr>
+                </thead>
+                <tbody id="corpoTabelaProdutos">
+                    
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <script src="./Exercicio24.js"></script>
+</body>
+</html>

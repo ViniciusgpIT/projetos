@@ -1,0 +1,9 @@
+{
+    "nome":"Vinicius",
+    "idade": 25,
+    "habilidade":"habilidade",
+    "endereço":{
+        "cidade":"São Paulo",
+        "uf":"SP"
+    }
+}

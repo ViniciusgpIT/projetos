@@ -1,0 +1,70 @@
+{
+  "hash": "aee79db8",
+  "configHash": "6478b959",
+  "lockfileHash": "b0f8d040",
+  "browserHash": "2cf901ff",
+  "optimized": {
+    "@angular/common": {
+      "src": "../../../../../../node_modules/@angular/common/fesm2022/common.mjs",
+      "file": "@angular_common.js",
+      "fileHash": "244622dd",
+      "needsInterop": false
+    },
+    "@angular/common/http": {
+      "src": "../../../../../../node_modules/@angular/common/fesm2022/http.mjs",
+      "file": "@angular_common_http.js",
+      "fileHash": "5dfd7834",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "439b5bc5",
+      "needsInterop": false
+    },
+    "@angular/forms": {
+      "src": "../../../../../../node_modules/@angular/forms/fesm2022/forms.mjs",
+      "file": "@angular_forms.js",
+      "fileHash": "d685e4b1",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "dc6d127f",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "16ca7ab7",
+      "needsInterop": false
+    },
+    "rxjs": {
+      "src": "../../../../../../node_modules/rxjs/dist/esm5/index.js",
+      "file": "rxjs.js",
+      "fileHash": "46fb7afc",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-UEBAVWC3": {
+      "file": "chunk-UEBAVWC3.js"
+    },
+    "chunk-HUVDZJTF": {
+      "file": "chunk-HUVDZJTF.js"
+    },
+    "chunk-U6V6DEGM": {
+      "file": "chunk-U6V6DEGM.js"
+    },
+    "chunk-OQP7OUDA": {
+      "file": "chunk-OQP7OUDA.js"
+    },
+    "chunk-WPBLD3DT": {
+      "file": "chunk-WPBLD3DT.js"
+    },
+    "chunk-PJVWDKLX": {
+      "file": "chunk-PJVWDKLX.js"
+    }
+  }
+}

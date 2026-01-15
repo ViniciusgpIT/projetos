@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suporte Técnico</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+</head>
+<h1>Chamados de Suporte Técnico</h1>
+
+<body>
+    <section>
+        <div>
+            <label for="tituloChamado"></label>
+            <input minlength="3" type="text" id="tituloChamado" placeholder="Título do chamado">
+        </div>
+        <div>
+            <label for="descricaoChamado"></label>
+            <input type="text" id="descricaoChamado" placeholder="Descrição">
+        </div>
+        <div>
+            <label for="responsavelChamado"></label>
+            <input type="text" id="responsavelChamado" placeholder="Responsável pelo chamado">
+        </div>
+        <button type="button" onclick="criaChamado();imprimirTabela()">Criar Chamado</button>
+    </section>
+    <hr />
+    <section>
+        <table class="table table-hover table-dark">
+            <thead>
+                <tr>
+                    <th class="col-2">Título</th>
+                    <th class="col-3">Descrição</th>
+                    <th class="col-2">Responsável</th>
+                    <th class="col-3" id="contagem"></th>
+                    <th class="col-2">Ações</th>
+                </tr>
+            </thead>
+            <tbody id="corpoDaTabela">
+            </tbody>
+        </table>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./Avaliacao05Ex01.js"></script>
+</body>
+
+</html>

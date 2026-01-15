@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursos</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+</head>
+
+<body style="background-color: aqua;">
+    <div class="container">
+        <header>
+            <h1>Cursos</h1>
+            <button class="btn btn-primary" type="button"
+                onclick="localStorage.clear();window.location='./Exercicio02Pg3.html'">Gerenciar Categorias</button>
+            <button class="btn btn-primary" type="button"
+                onclick="localStorage.clear();window.location='./Exercicio02Pg4.html'">Gerenciar Mentores</button>
+        </header>
+        <div>
+            <h6>Filtrar curso por:</h6>
+            <div>
+                <label for="filtroCategoria">Categoria</label>
+                <input type="text" id="filtroCategoria">
+            </div>
+            <div>
+                <label for="filtroMentor">Mentor</label>
+                <input type="text" id="filtroMentor">
+            </div>
+            <button class="btn btn-primary" type="button" onclick="getCursos()">Filtrar</button>
+            <button class="btn btn-primary" type="button"
+                onclick="document.getElementById('filtroCategoria').value = '';document.getElementById('filtroMentor').value = '';getCursos()">Limpar
+                Filtragem</button>
+        </div>
+        <table class="table table-bordered table-dark">
+            <thead>
+                <tr>
+                    <th class="col-1">ID</th>
+                    <th class="col-2">Título</th>
+                    <th class="col-2">Categoria</th>
+                    <th class="col-2">Mentor</th>
+                    <th class="col-1">Preço</th>
+                    <th class="col-1">C.H</th>
+                    <th class="col-2">Nível</th>
+                    <td style="text-align: center;"><button class="btn btn-primary" type="button"
+                            onclick="localStorage.clear();window.location='./Exercicio02Pg2.html'">Criar Curso</button>
+                    </td>
+                </tr>
+            </thead>
+            <tbody id="corpoTabelaCursos">
+            </tbody>
+        </table>
+        <p id="infosTabela" class="badge badge-primary text-wrap">
+        </p>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./Exercicio02Pg1.js"></script>
+</body>
+
+</html>

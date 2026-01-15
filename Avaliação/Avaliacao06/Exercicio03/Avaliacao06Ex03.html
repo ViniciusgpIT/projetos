@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vagas de Trabalho</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+</head>
+
+<body>
+    <section>
+        <div>
+            <div>
+                <label for="campoEmpresa">Informe a Empresa desejada:</label>
+                <input type="text" id="campoEmpresa" />
+                <button type="button" class="btn btn-info" onclick="imprimirVagas(),document.getElementById('tabelaCandidatos').innerHTML = ''">Filtrar Vagas</button>
+            </div>
+            <div>
+                    <label for="tipoDeContratacao">Tipo de Contratação</label>
+                    <select name="tipoDeContratacao" id="tipoDeContratacao">
+                        <option value="1">Não informar</option>
+                        <option value="2">CLT</option>
+                        <option value="3">PJ</option>
+                    </select>
+            </div>
+    </section>
+    <hr />
+    <section>
+        <div class="container text-center">
+            <table class="table table-bordered table-dark">
+                <thead>
+                    <tr>
+                        <th>Cargo</th>
+                        <th>Empresa</th>
+                        <th>Salário</th>
+                        <th>Tipo de contratação</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody id="tabelaVagas">
+                </tbody>
+            </table>
+        </div>
+        <div class="container text-center">
+            <table class="table table-bordered table-dark">
+                <thead>
+                    <tr>
+                        <th>Nome</th>
+                        <th>Idade</th>
+                        <th>Experiência</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelaCandidatos">
+                </tbody>
+            </table>
+            <p id="infoSalarios"></p>
+        </div>
+    </section>
+
+    <script src="./Avaliacao06Ex03.js"></script>
+</body>
+
+</html>

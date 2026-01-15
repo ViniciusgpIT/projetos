@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciar Clientes</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+
+        .header-bg {
+            background: linear-gradient(135deg, #0062cc 0%, #0096ff 100%);
+            color: white;
+        }
+
+        .navbar-custom {
+            background: linear-gradient(135deg, #004085 0%, #0069d9 100%);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .navbar-custom .navbar-brand,
+        .navbar-custom .navbar-nav .nav-link {
+            color: white !important;
+        }
+
+        .navbar-custom .navbar-nav .nav-link:hover {
+            color: #e9ecef !important;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 4px;
+        }
+
+        .navbar-custom .navbar-toggler {
+            border-color: rgba(255, 255, 255, 0.5);
+        }
+
+        .navbar-custom .navbar-toggler-icon {
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.8%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+        }
+
+        .card-shadow {
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .required:after {
+            content: " *";
+            color: red;
+        }
+
+        .btn-action {
+            margin-right: 5px;
+            margin-bottom: 5px;
+        }
+
+        .table-container {
+            overflow-x: auto;
+        }
+
+        .badge-ativo {
+            background-color: #28a745;
+            color: white;
+        }
+
+        .badge-inativo {
+            background-color: #6c757d;
+            color: white;
+        }
+
+        .filtro-container {
+            background-color: white;
+            border-radius: 5px;
+            padding: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-link.disabled {
+            color: #e9ecef !important;
+            opacity: 0.8;
+            cursor: default;
+        }
+
+        .nav-link.disabled:hover {
+            background-color: transparent !important;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header-bg">
+        <div class="container py-4">
+            <div class="d-flex justify-content-between align-items-center">
+                <div>
+                    <h1 class="mb-0">Sistema de Gestão de Projetos</h1>
+                    <p class="mb-0 mt-1">Gerenciar Clientes</p>
+                </div>
+                <div>
+                    <button type="button" class="btn btn-outline-light"
+                        onclick="window.location = './paginaPrincipal.html'">
+                        <i class="fas fa-arrow-left mr-1"></i> Voltar para Página Principal
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar de Navegação - CLIENTES -->
+    <nav class="navbar navbar-expand-lg navbar-custom">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mr-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="./paginaPrincipal.html">
+                            <i class="fas fa-home mr-1"></i> Página Principal
+                        </a>
+                    </li>
+                    <li class="nav-item active">
+                        <span class="nav-link disabled">
+                            <i class="fas fa-users mr-1"></i> Gerenciar Clientes
+                        </span>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./crudColab.html">
+                            <i class="fas fa-user-tie mr-1"></i> Gerenciar Colaboradores
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-4">
+        <!-- Botão Adicionar e Filtro -->
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h4>Lista de Clientes</h4>
+            <button type="button" class="btn btn-primary" onclick="abrirModalAdicionar()">
+                <i class="fas fa-plus mr-1"></i> Adicionar Cliente
+            </button>
+        </div>
+
+        <!-- Filtro de Ativos/Inativos - CORRIGIDO -->
+        <div class="filtro-container">
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="filtroAtivo" id="filtroTodos" value="todos" checked
+                    onchange="filtrarClientes()">
+                <label class="form-check-label" for="filtroTodos">Todos os Clientes</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="filtroAtivo" id="filtroAtivos" value="ativos"
+                    onchange="filtrarClientes()">
+                <label class="form-check-label" for="filtroAtivos">Clientes Ativos</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="filtroAtivo" id="filtroInativos" value="inativos"
+                    onchange="filtrarClientes()">
+                <label class="form-check-label" for="filtroInativos">Clientes Inativos</label>
+            </div>
+        </div>
+
+        <!-- Tabela de Clientes -->
+        <div class="card card-shadow">
+            <div class="card-header bg-white d-flex justify-content-between align-items-center">
+                <h5 class="mb-0">Clientes</h5>
+                <span class="badge badge-primary" id="contadorClientes">0 clientes</span>
+            </div>
+            <div class="card-body p-0">
+                <div class="table-container">
+                    <table class="table table-hover mb-0">
+                        <thead class="thead-light">
+                            <tr>
+                                <th scope="col">Nome do Cliente</th>
+                                <th scope="col">Gerente Comercial</th>
+                                <th scope="col">Data de Entrada</th>
+                                <th scope="col">Status</th>
+                                <th scope="col" class="text-center">Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody id="corpoDaTabela">
+                            <!-- Os dados serão inseridos aqui via JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal para Adicionar/Editar Cliente -->
+    <div class="modal fade" id="modalCliente" tabindex="-1" role="dialog" aria-labelledby="modalClienteLabel"
+        aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalClienteLabel">Adicionar Cliente</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <form id="formCliente">
+                        <input type="hidden" id="clienteId">
+                        <div class="form-group">
+                            <label for="nomeCliente" class="required">Nome do Cliente</label>
+                            <input type="text" class="form-control" id="nomeCliente" required>
+                            <div class="invalid-feedback">
+                                Por favor, informe o nome do cliente.
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="gerenteComercial" class="required">Gerente Comercial</label>
+                            <select class="form-control" id="gerenteComercial" required>
+                                <option value="">Selecione um gerente comercial</option>
+                            </select>
+                            <div class="invalid-feedback">
+                                Por favor, selecione um gerente comercial.
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="dataEntrada" class="required">Data de Entrada</label>
+                            <input type="date" class="form-control" id="dataEntrada" required>
+                            <div class="invalid-feedback">
+                                Por favor, selecione uma data de entrada válida (não futura).
+                            </div>
+                        </div>
+                        <div class="form-group form-check">
+                            <input type="checkbox" class="form-check-input" id="ativo" checked>
+                            <label class="form-check-label" for="ativo">Cliente Ativo</label>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Cancelar</button>
+                    <button type="button" class="btn btn-primary" onclick="salvarCliente()">Salvar Cliente</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts do Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
+        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct"
+        crossorigin="anonymous"></script>
+    <!-- SweetAlert -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <!-- Script da aplicação -->
+    <script src="./crudClientes.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,84 @@
+{
+  "ferias": [
+    {
+      "id": "gt52",
+      "status": "Negado",
+      "colaboradorId": "sa75",
+      "dataInicio": "2026-03-01T12:00:00.000Z",
+      "qtdDias": 15,
+      "motivo": ""
+    },
+    {
+      "id": "gt53",
+      "status": "Pendente",
+      "colaboradorId": "sa75",
+      "dataInicio": "2026-01-01T12:00:00.000Z",
+      "qtdDias": 15,
+      "motivo": "Impacto por estar a frente do programa IT Lindos"
+    },
+    {
+      "id": "fgdikscyx5",
+      "status": "Aprovado",
+      "colaboradorId": "sa75",
+      "dataInicio": "2025-11-04T00:00:00.000Z",
+      "qtdDias": 7,
+      "motivo": "Corrigir a avaliação modular."
+    },
+    {
+      "id": "ffwm8i56rx",
+      "status": "Pendente",
+      "colaboradorId": "cajxosj1mo",
+      "dataInicio": "2025-11-03T00:00:00.000Z",
+      "qtdDias": 15,
+      "motivo": "Retiro sabático."
+    }
+  ],
+  "colaboradores": [
+    {
+      "id": "iu72",
+      "nome": "Anderson Dias",
+      "cpf": "89352179056",
+      "email": "anderson.dias@itlean.com.br",
+      "cargoId": "0o0o",
+      "gestorId": ""
+    },
+    {
+      "id": "sa75",
+      "nome": "Matheus Pinheiro",
+      "cpf": "05616145041",
+      "email": "matheus.pinheiro@itlean.com.br",
+      "cargoId": "i87q",
+      "gestorId": "iu72"
+    },
+    {
+      "nome": "Vinicius Gomes",
+      "cpf": "47901380896",
+      "email": "vinicius.gomes@itlean.com.br",
+      "cargoId": "cargoobif6wu8h",
+      "gestorId": "iu72",
+      "id": "cajxosj1mo"
+    }
+  ],
+  "cargos": [
+    {
+      "id": "0o0o",
+      "nome": "Gestor",
+      "gestor": true
+    },
+    {
+      "id": "i87q",
+      "nome": "Analista Power Platform",
+      "gestor": false
+    },
+    {
+      "id": "p09a",
+      "nome": "Scrum Master",
+      "gestor": true
+    },
+    {
+      "id": "cargoobif6wu8h",
+      "nome": "Developer treinee",
+      "gestor": false
+    }
+  ]
+}

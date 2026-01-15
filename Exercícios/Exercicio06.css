@@ -1,0 +1,42 @@
+html {
+    background-color: rgb(126, 126, 235);
+}
+
+header {
+    background-color: black;
+    color: white;
+    margin: auto;
+    text-align: center;
+    padding: 1px 0 1px 0;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+
+}
+
+input {
+    border-radius: 5px;
+    background-color: rgb(236, 230, 230);
+    border: none;
+    align-items: baseline;
+}
+
+body {
+    margin: 10% 25% 10% 25%;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+section {
+    background-color: white;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.Legenda {
+    margin: auto;
+    margin-left: 15px;
+}
+
+div {
+    margin: 10px 10px 10px 10px;
+}

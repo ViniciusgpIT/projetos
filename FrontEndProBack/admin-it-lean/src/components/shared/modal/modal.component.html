@@ -1,0 +1,38 @@
+<!-- Overlay de fundo -->
+<div 
+  class="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-50" 
+  (click)="onClose()"
+>
+  <!-- Conteúdo do modal -->
+  <div 
+    class="bg-white rounded-lg shadow-xl w-full max-w-md m-4"
+    (click)="onModalContentClick($event)"
+  >
+    <!-- Cabeçalho -->
+    <div class="p-5 border-b">
+      <h3 class="text-xl font-semibold text-gray-800">{{ title() }}</h3>
+    </div>
+
+    <!-- Corpo (conteúdo projetado) -->
+    <div class="p-6">
+      <ng-content select="[body]"></ng-content>
+    </div>
+
+    <!-- Rodapé -->
+    <div class="p-4 bg-gray-50 rounded-b-lg">
+      <ng-content select="[footer]"></ng-content>
+      
+      <!-- Renderiza botões padrão se nenhum rodapé for fornecido -->
+      @if (showConfirmButtons()) {
+         <div class="flex justify-end space-x-3">
+          <button (click)="onClose()" class="px-4 py-2 text-sm font-medium text-gray-700 bg-gray-200 rounded-md hover:bg-gray-300">
+            Não
+          </button>
+          <button (click)="onConfirm()" class="px-4 py-2 text-sm font-medium text-white bg-red-600 rounded-md hover:bg-red-700">
+            Sim
+          </button>
+        </div>
+      }
+    </div>
+  </div>
+</div>

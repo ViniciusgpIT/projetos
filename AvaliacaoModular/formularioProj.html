@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Projeto</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <style>
+        body {
+            background-color: #f8f9fa;
+            padding: 20px;
+        }
+        .header-bg {
+            background: linear-gradient(135deg, #0062cc 0%, #0096ff 100%);
+            color: white;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+        }
+        .card-shadow {
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .required:after {
+            content: " *";
+            color: red;
+        }
+        .btn-action {
+            margin-right: 10px;
+        }
+        .edit-badge {
+            background-color: #ffc107;
+            color: #212529;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- Cabeçalho -->
+        <div class="header-bg">
+            <div class="container py-4">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <h1 class="mb-0">Sistema de Gestão de Projetos</h1>
+                        <div class="d-flex align-items-center mt-1">
+                            <p class="mb-0 mr-2" id="tituloFormulario">Novo Projeto</p>
+                            <span class="badge edit-badge d-none" id="badgeEdicao">Modo Edição</span>
+                        </div>
+                    </div>
+                    <div>
+                        <button type="button" class="btn btn-outline-light" onclick="window.location = './paginaPrincipal.html'">
+                            <i class="fas fa-arrow-left mr-1"></i> Voltar para Lista
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Formulário -->
+        <div class="card card-shadow">
+            <div class="card-header bg-white d-flex justify-content-between align-items-center">
+                <h5 class="mb-0" id="cardTitle">Cadastrar Novo Projeto</h5>
+                <span class="text-muted" id="idProjetoDisplay"></span>
+            </div>
+            <div class="card-body">
+                <form id="formProjeto">
+                    <input type="hidden" id="projetoId">
+                    
+                    <div class="form-row">
+                        <div class="form-group col-md-6">
+                            <label for="nomeProjeto" class="required">Nome do Projeto</label>
+                            <input type="text" class="form-control" id="nomeProjeto" minlength="3" required>
+                            <div class="invalid-feedback">
+                                O nome do projeto deve ter pelo menos 3 caracteres.
+                            </div>
+                            <small class="form-text text-muted">
+                                Mínimo 3 caracteres
+                            </small>
+                        </div>
+                        <div class="form-group col-md-6">
+                            <label for="cliente" class="required">Cliente</label>
+                            <select class="form-control" id="cliente" required>
+                                <option value="">Selecione um cliente</option>
+                            </select>
+                            <div class="invalid-feedback">
+                                Por favor, selecione um cliente.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group col-md-6">
+                            <label for="gestor" class="required">Gestor Responsável</label>
+                            <select class="form-control" id="gestor" required>
+                                <option value="">Selecione um gestor</option>
+                            </select>
+                            <div class="invalid-feedback">
+                                Por favor, selecione um gestor responsável.
+                            </div>
+                        </div>
+                        <div class="form-group col-md-6">
+                            <label for="orcamento" class="required">Orçamento (R$)</label>
+                            <input type="number" class="form-control" id="orcamento" min="0.01" step="0.01" required>
+                            <div class="invalid-feedback">
+                                Por favor, informe um orçamento válido (maior que zero).
+                            </div>
+                            <small class="form-text text-muted">
+                                Valor deve ser maior que zero
+                            </small>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group col-md-6">
+                            <label for="dataInicio" class="required">Data de Início</label>
+                            <input type="date" class="form-control" id="dataInicio" required>
+                            <div class="invalid-feedback">
+                                Por favor, selecione a data de início.
+                            </div>
+                        </div>
+                        <div class="form-group col-md-6">
+                            <label for="dataFim" class="required">Data de Finalização</label>
+                            <input type="date" class="form-control" id="dataFim" required>
+                            <div class="invalid-feedback">
+                                A data de finalização deve ser posterior à data de início.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row mt-4">
+                        <div class="col-12 d-flex justify-content-end">
+                            <button type="button" class="btn btn-secondary btn-action" onclick="cancelar()">
+                                <i class="fas fa-times mr-1"></i> Cancelar
+                            </button>
+                            <button type="button" class="btn btn-primary" onclick="salvarProjeto()">
+                                <i class="fas fa-save mr-1"></i> <span id="textoBotaoSalvar">Salvar Projeto</span>
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+   
+    <!-- Scripts do Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
+        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct"
+        crossorigin="anonymous"></script>
+    <!-- SweetAlert -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <!-- Script da aplicação -->
+    <script src="./formularioProj.js"></script>
+</body>
+
+</html>

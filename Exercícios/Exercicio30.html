@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+</head>
+
+<body class="container text-center">
+    <div class="container text-center">
+        <table class="table">
+            <thead>
+                <tr>
+                    <th colspan="5">
+                        <h1>LISTA DE PEDIDOS</h1>
+                    </th>
+                </tr>
+                <tr>
+                    <th>ID do Pedido</th>
+                    <th>Nome do Cliente</th>
+                    <th>Data</th>
+                    <th>Status</th>
+                    <td> <button type="button" class="btn btn-info"
+                            onclick="document.getElementById('tabelaDetalhes').innerHTML=''">Limpar Filtro</button></td>
+                </tr>
+            </thead>
+            <tbody id="corpoTabelaPedidos">
+
+            </tbody>
+        </table>
+    </div>
+    <div>
+        <table id="tabela2" style="visibility: hidden;" class="table">
+            <thead>
+                <tr>
+                    <th colspan="5">
+                        <h1>Produtos</h1>
+                    </th>
+                </tr>
+                <tr>
+                    <th>ID</th>
+                    <th>ID do Pedido</th>
+                    <th>Nome</th>
+                    <th>Quantidade</th>
+                    <th>Preço</th>
+                </tr>
+            </thead>
+            <tbody id="corpoDaTabela2">
+            </tbody>
+            <tfoot id="peDaTabela">
+            </tfoot>
+        </table>
+        `
+    </div>
+    <script src="./Exercicio30.js"></script>
+</body>
+
+</html>
